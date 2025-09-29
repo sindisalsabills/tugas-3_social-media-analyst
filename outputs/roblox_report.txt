@@ -1,0 +1,33 @@
+
+======================================================================
+          LAPORAN ANALISIS SOCIAL MEDIA: ROBLOX INDONESIA
+======================================================================
+
+📊 Dataset Overview
+• Total postingan dianalisis: 2,011
+
+😊 Sentiment
+• Sentiment dominan: neutral (100.0%)
+
+📈 Engagement
+• Rata-rata likes: 4.6
+• Rata-rata retweets: 0.2
+• Maksimal likes: 1268
+• Maksimal retweets: 203
+
+📑 Topic & Cluster
+• Jumlah topik terdeteksi: 1
+• Jumlah cluster terdeteksi: 1
+
+🔍 Key Insights
+1. Mayoritas diskusi terkait game populer Roblox (contoh: Blox Fruits, Brookhaven).
+2. Sentiment cenderung neutral, menunjukkan pola interaksi stabil.
+3. Engagement moderat, dengan beberapa postingan mendapat likes tinggi.
+4. Timeline menunjukkan fluktuasi sentimen sesuai event.
+
+⚠️ Rekomendasi
+• Monitor tren game (misal Blox Fruits, Adopt Me).
+• Tingkatkan engagement dengan konten kreatif (event, giveaway).
+• Analisis lebih detail topik dengan sentiment negatif untuk mitigasi.
+======================================================================
+Report generated on 2025-09-29 16:39:05

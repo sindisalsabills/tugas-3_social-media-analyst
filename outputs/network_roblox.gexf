@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2025-09-29">
+    <creator>NetworkX 3.5</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="frequency" type="long" />
+      <attribute id="1" title="category" type="string" />
+    </attributes>
+    <nodes>
+      <node id="emo" label="emo">
+        <attvalues>
+          <attvalue for="0" value="26" />
+          <attvalue for="1" value="unknown" />
+        </attvalues>
+      </node>
+      <node id="hat" label="hat">
+        <attvalues>
+          <attvalue for="0" value="39" />
+          <attvalue for="1" value="avatar_item" />
+        </attvalues>
+      </node>
+      <node id="admin" label="admin">
+        <attvalues>
+          <attvalue for="0" value="12" />
+          <attvalue for="1" value="unknown" />
+        </attvalues>
+      </node>
+      <node id="limited" label="limited">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="unknown" />
+        </attvalues>
+      </node>
+      <node id="outfit" label="outfit">
+        <attvalues>
+          <attvalue for="0" value="14" />
+          <attvalue for="1" value="unknown" />
+        </attvalues>
+      </node>
+      <node id="robux" label="robux">
+        <attvalues>
+          <attvalue for="0" value="27" />
+          <attvalue for="1" value="currency" />
+        </attvalues>
+      </node>
+      <node id="dev" label="dev">
+        <attvalues>
+          <attvalue for="0" value="12" />
+          <attvalue for="1" value="developer_event" />
+        </attvalues>
+      </node>
+      <node id="developer" label="developer">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="unknown" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="emo" target="hat" id="0" weight="4" />
+      <edge source="admin" target="limited" id="1" weight="2" />
+      <edge source="outfit" target="robux" id="2" weight="3" />
+      <edge source="dev" target="developer" id="3" weight="3" />
+    </edges>
+  </graph>
+</gexf>
